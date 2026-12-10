@@ -1,0 +1,1 @@
+<script setup>defineProps({item:{type:Object,required:true}});defineEmits(['remove'])</script><template><article class="card"><span class="pill">{{item.category}} · {{item.level}}</span><h3 style="margin-top:13px">{{item.title}}</h3><p class="muted">{{item.description}}</p><button @click="$emit('remove',item.id)">Удалить</button></article></template>

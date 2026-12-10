@@ -1,0 +1,11 @@
+check,result
+Stable keys,done
+Optional fields,done
+Empty state,done
+Search trims spaces,done
+Build command documented,done
+Props are not mutated,done
+Error state is visible,done
+Composable reused,done
+No console warnings,review manually
+Performance comparison,review manually

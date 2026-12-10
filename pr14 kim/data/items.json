@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "title": "Основы HTML",
+    "category": "Frontend",
+    "description": "Семантика"
+  },
+  {
+    "id": 2,
+    "title": "Vue компоненты",
+    "category": "Frontend",
+    "description": "Props и события"
+  }
+]

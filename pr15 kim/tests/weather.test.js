@@ -1,0 +1,2 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {weatherLabel,validWeather} from '../src/utils/weather.js';import mock from '../data/mock_forecast.json' with {type:'json'};
+test('weather code is mapped',()=>assert.equal(weatherLabel(0).text,'Ясно'));test('unknown weather has fallback',()=>assert.ok(weatherLabel(999).text));test('mock response has expected shape',()=>assert.equal(validWeather(mock),true));

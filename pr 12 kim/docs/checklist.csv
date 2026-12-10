@@ -1,0 +1,9 @@
+check,status
+Options API state and computed filtering,verify in browser
+Props and emits interaction,verify in browser
+Stable id keys,verify in browser
+Search trims whitespace,verify in browser
+Category filtering,verify in browser
+Required title validation,verify in browser
+Empty state,verify in browser
+Ten point checklist,prepared

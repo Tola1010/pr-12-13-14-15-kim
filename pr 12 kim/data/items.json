@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "title": "Основы HTML",
+    "category": "Frontend",
+    "description": "Семантическая разметка и структура документа",
+    "level": "Начальный"
+  },
+  {
+    "id": 2,
+    "title": "Практика CSS",
+    "category": "Frontend",
+    "description": "Стили, сетки и адаптивность",
+    "level": "Начальный"
+  },
+  {
+    "id": 3,
+    "title": "JavaScript для интерфейсов",
+    "category": "JavaScript",
+    "description": "События, массивы и работа с DOM",
+    "level": "Средний"
+  },
+  {
+    "id": 4,
+    "title": "Основы Git",
+    "category": "Инструменты",
+    "description": "Коммиты, ветки и удалённые репозитории",
+    "level": "Начальный"
+  }
+]

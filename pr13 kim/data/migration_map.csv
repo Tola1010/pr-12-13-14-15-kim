@@ -1,0 +1,7 @@
+options_api,composition_api
+data,ref
+computed,computed
+methods,functions
+mounted,onMounted
+props,defineProps
+emits,defineEmits
